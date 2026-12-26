@@ -1,6 +1,6 @@
 # Hi, I'm Amira Sabry 👋
 
-**Data Analyst | AI & Machine Learning Enthusiast**  
+**Data Analyst   
 Graduate of Public Policy Information Systems (Faculty of Commerce, 2026). I focus on turning raw, messy datasets into clean, actionable business insights and interactive dashboards.
 
 ---
@@ -14,7 +14,7 @@ Graduate of Public Policy Information Systems (Faculty of Commerce, 2026). I foc
 ---
 
 ### 🚀 Featured Projects
-1. **End-to-End Supply Chain Analytics & ML** *(Coming Soon / In Progress)*  
+1. **End-to-End Supply Chain Analytics  
    - Data cleaning, modeling, and visualization across Power Query, MySQL, Python, Excel, Power BI, and Tableau.
 ---
 
