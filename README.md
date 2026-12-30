@@ -21,4 +21,4 @@ Graduate of Public Policy Information Systems (Faculty of Commerce, 2026). I foc
 ### 📫 Connect with Me
 - **LinkedIn:** [www.linkedin.com/in/amira-sabry1]
 - **Email:** [amirasa467@gmail.com]
-- portfolio:**[file:///E:/download/index.html]
+
